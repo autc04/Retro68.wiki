@@ -1,5 +1,3 @@
-# Debugging
-
 Unfortunately, Retro68 doesn't include a proper debugger.
 
 ## Common Problems
